@@ -448,10 +448,6 @@ if feature == "Summarization":
                                             st.session_state.pending_trace_id = data.get("trace_id")
                                             continue
 
-                                        if data.get("type") == "shield_violation":
-                                            assistant_response = f"🛡️ {data.get('message', 'Content blocked by safety shields')}"
-                                            break
-
                                         if data.get("error"):
                                             assistant_response = f"Error: {data.get('error')}"
                                             break

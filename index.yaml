@@ -2,6 +2,15 @@ apiVersion: v1
 entries:
   canopy-ui:
   - apiVersion: v2
+    created: "2026-12-29T10:20:08.287424186Z"
+    description: Frontend for Canopy by AI501 GenAIOps Enablement
+    digest: 3684bc236c1466134090cea81d05dbbe80a87ab5fff3829845339629617e870b
+    icon: https://www.svgrepo.com/show/396280/deciduous-tree.svg
+    name: canopy-ui
+    urls:
+    - https://github.com/ckavili/frontend/releases/download/canopy-ui-0.0.16/canopy-ui-0.0.16.tgz
+    version: 0.0.16
+  - apiVersion: v2
     created: "2026-05-29T16:05:38.353176761Z"
     description: Frontend for Canopy by AI501 GenAIOps Enablement
     digest: 72dc8192ab1b31d6e406e0000fbaf32a721a3e9d9109ec38d3a267b08edc7257
@@ -82,4 +91,4 @@ entries:
     urls:
     - https://github.com/rhoai-genaiops/frontend/releases/download/canopy-ui-0.0.1/canopy-ui-0.0.1.tgz
     version: 0.0.1
-generated: "2026-05-29T16:05:38.353209216Z"
+generated: "2026-12-29T10:20:08.287485961Z"
